@@ -63,6 +63,9 @@ class MainActivity : Activity() {
         downloadButton = button("⬇ تنزيل اللغتين / Télécharger") { download() }
         root.addView(status)
         root.addView(downloadButton)
+        root.addView(button("✨ كتابة احترافية بالذكاء الاصطناعي") {
+            startActivity(Intent(this, AiActivity::class.java))
+        })
         root.addView(direction)
         root.addView(button("⇄ عكس / Inverser") {
             arToFr = !arToFr
