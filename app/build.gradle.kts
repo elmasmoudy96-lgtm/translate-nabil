@@ -4,7 +4,7 @@ plugins {
 }
 android {
     namespace = "com.nabil.translate"
-    compileSdk = 35
+    compileSdk = 36
     defaultConfig {
         applicationId = "com.nabil.translate"
         minSdk = 24
@@ -20,7 +20,7 @@ android {
 dependencies {
     implementation("com.google.mlkit:translate:17.0.3")
     implementation("com.google.mlkit:text-recognition:16.0.1")
-    implementation("com.google.ai.edge.litertlm:litertlm-android:latest.release")
+    implementation("com.google.ai.edge.litertlm:litertlm-android:0.20.1")
 }
 kotlin {
     compilerOptions { jvmTarget.set(org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_17) }
